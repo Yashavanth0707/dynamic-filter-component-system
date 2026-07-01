@@ -1,6 +1,6 @@
 import React from 'react';
 import { Box, TextField, Typography } from '@mui/material';
-import type { FilterValue, DateOperator } from '../../../types/filter.types';
+import type { FilterValue } from '../../../types/filter.types';
 
 interface Props {
   value: FilterValue;

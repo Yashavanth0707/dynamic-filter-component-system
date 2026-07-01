@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { Box, Container, GlobalStyles } from '@mui/material';
 import { employeesData } from './data/employees';
 import { employeeFilterConfig } from './config/employeeFilterConfig';
